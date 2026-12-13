@@ -1,6 +1,6 @@
 # Manuel Alvarez
 
-**AI Engineer · Production agents, Python & Rust backends and cloud AI products**
+**AI Engineer · Production agents, Python backends and cloud AI products**
 
 I build systems that connect model behavior to reliable delivery: voice/text agents, LLM evaluation, semantic retrieval and asynchronous workflows. Based in Lima, Peru; available remotely across US and European time zones and open to sponsored relocation.
 
